@@ -134,11 +134,11 @@ The chatbot operates in four main modes:
 
 ## 📝 License
 
-[Add your license here]
+This project is developed by John Rey Luis A. Dasmariñas. All rights reserved.
 
 ## 🤝 Contributing
 
-[Add contribution guidelines here]
+This is a personal project. If you're interested in contributing, feel free to open an issue or submit a pull request. Suggestions and feedback are always welcome!
 
 ## 📧 Contact
 
