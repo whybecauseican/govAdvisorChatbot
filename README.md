@@ -142,7 +142,8 @@ The chatbot operates in four main modes:
 
 ## 📧 Contact
 
-[Add contact information here]
+**John Rey Luis A. Dasmariñas**  
+Email: jrldasmarinas@gmail.com
 
 ## 🙏 Acknowledgments
 
