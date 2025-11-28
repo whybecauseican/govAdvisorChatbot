@@ -1,0 +1,7 @@
+flask
+openai
+python-dotenv
+requests
+flask-socketio
+httpx
+
